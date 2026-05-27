@@ -1,0 +1,251 @@
+/*Footer siempre pegado a la parte de abajo de la pagina*/
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+/*Configuracion del cuerpo de la pagina*/
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #0f172a;
+}
+
+/*Estilos de la cabezera*/
+header {
+    background-color: #1e293b;
+    color: white;
+    padding: 10px;
+}
+
+.titulo{
+    text-align: center;
+    font-size: 50px;
+}
+
+/*Alineacion horizontal y quitar puntos de lista de el menu de navegacion*/
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/*Cambio de color al pasar el raton por encima de los enlaces de el menu de navegacion*/
+nav a:hover {
+    color: lightgreen;
+}
+
+main {
+    padding: 20px;
+    color: white;
+}
+
+/*Pie de pagina fijado enla parte de abajo de la pagina*/
+footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/*Diseño de cuadricula para enseñar los productos*/
+.galeria {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.galeria img {
+    width: 250px;
+}
+
+/*Estilo para cada producto*/
+.producto{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    margin-bottom:40px;
+}
+
+.producto img{
+    width:250px;
+}
+
+/*Estilo de las palabras al lado de cada producto*/
+.info{
+    color:white;
+    max-width:500px;
+}
+
+.info h3{
+    margin-bottom:10px;
+}
+
+/*Formulario centrado y en columna*/
+form {
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    margin: 0 auto;
+}
+
+/*Estilo del titulo de la pagina de presupuesto*/
+#presupuesto{
+    text-align: center;
+    font-size: 30px;
+}
+
+button {
+    margin-top: 10px;
+}
+
+/*Estilo del titulo de la pagina de contacto*/
+#contacto{
+    text-align: center;
+}
+
+/*Estilo para organizar y centrar el texto y la imagen de la pagina de contacto*/
+.contenedor-contacto{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+/*Posicionamiento del texto a la izquienda en la pagina de contacto*/
+.texto{
+    text-align: left;
+}
+
+.redes-sociales {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 10px;
+}
+
+#instagram,#x {
+    border-radius: 10px;
+    opacity: 0.6;
+    transition: opacity 0.3s;
+}
+
+#instagram:hover,#x:hover {
+    opacity: 1;
+}
+
+/*Posicionamiento del logo de la empresa*/
+.logo{
+    position: absolute;
+    width: 125px;
+    top: 25px;
+    border-radius: 10px;
+    left: 30px;
+}
+
+.titulo-index {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 40px;
+}
+
+.contenedor-cajas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin: 50px;
+}
+
+.caja {
+    background-color: #1b1b1b;
+    color: white;
+    width: 300px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px cyan;
+    transition: 0.3s;
+}
+
+.caja:hover {
+    transform: scale(1.05);
+}
+
+.caja img {
+    background-color: #2b2b2b;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.caja h3 {
+    margin-top: 20px;
+    color: cyan;
+}
+
+.caja p {
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+.ofertas {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.ofertas h2 {
+    font-size: 35px;
+    color: cyan;
+    margin-bottom: 40px;
+}
+
+.contenedor-ofertas {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.tarjeta-oferta {
+    background-color: #1b1b1b;
+    color: white;
+    width: 280px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px cyan;
+    transition: 0.3s;
+}
+
+.tarjeta-oferta:hover {
+    transform: scale(1.05);
+}
+
+.tarjeta-oferta img {
+    border-radius: 10px;
+}
+
+.precio {
+    color: lightgreen;
+    font-size: 25px;
+    font-weight: bold;
+}

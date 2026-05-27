@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>PCMAX</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+<header>
+    <h1 class="titulo">PCMAX</h1>
+    <img class="logo" src="../assets/img/LOGOPCMAX.jpg" alt="logo PCMAX" width="130" height="130">
+    <nav>
+        <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="presupuesto.html">Presupuesto</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+  
+  <h2 id="presupuesto">Presupuesto</h2> <!--Titulo de la pagina presupuesto-->
+  
+    <form>
+        <label for="nombre">Nombre:</label> <!--Indicamos el campo Nombre-->
+            <input id="nombre" type="text" name="nombre" required minlength="3" maxlength="30" placeholder="Nombre completo" autocomplete="name"><br> <!--Campo obligatorio de introduccion de nombre-->
+
+        <label for="email">Email:</label> <!--Indicamos el campo Email-->
+            <input id="email" type="email" name="email" required placeholder="ejemplo@gmail.com" autocomplete="email"><br> <!--Campo obligatorio de introduccion de correo-->
+
+        <label for="telefono">Teléfono:</label> <!--Indicamos el campo Telefono-->
+            <input id="telefono" type="tel" name="telefono" required placeholder="Escriba su numero telefonico" pattern="[0-9]{9}"><br> <!--Campo obligatorio de introduccion de telefono-->
+
+        <label for="informacion">Más información:</label> <!--Indicamos area de comentarios-->
+            <textarea id="informacion" name="informacion" required minlength="10" placeholder="Escribe aqui tu consulta..."></textarea><br> <!--Campo para introducir mas informacion--> 
+
+        <label>
+            <input type="checkbox" name="privacidad" value="aceptado" required> <!--Casilla del checkbox obligatoria-->
+            Acepto la política de privacidad <!--Nombre del Chexkbox-->
+        </label><br>
+        
+            <button type="submit">Enviar</button> <!--Boton para enviar el formulario-->
+    </form>
+
+</main>
+
+<footer>
+    <div class="footer-info">
+    <p>© 2026 PCMAX</p> <!--Aviso Legal-->
+    <p>Dirección: Calle Anaitasuna</p> <!--Direccion de la tienda-->
+    </div>
+    <div class="redes-sociales">
+    <a href="https://www.instagram.com" target="_blank"> <!--Enlace a Instagram-->
+        <img id="instagram" src="../assets/icons/Instagram_logo.webp" alt="instagram" width="50" height="50"> <!--Logo de Instagram-->
+    </a>
+    <a href="https://x.com/?lang=es" target="_blank"> <!--Enlace a X-->
+        <img id="x" src="../assets/icons/X_logo.webp" alt="x" width="50" height="50"> <!--Logo de X-->
+    </a>
+    </div>
+</footer>
+
+</body>
+</html>
